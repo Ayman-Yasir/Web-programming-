@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J's Gallery</title>
+
+    <style>
+        body {
+            background: #cfcfcf;
+            font-family: "Times New Roman", serif;
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 70px;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            margin: 0 30px;
+            color: blue;
+            font-size: 22px;
+        }
+
+        .container {
+            width: 95%;
+            margin: auto;
+        }
+
+        .top {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .text {
+            width: 55%;
+            font-size: 20px;
+        }
+
+        .side-image {
+            width: 45%;
+        }
+
+        .side-image img {
+            width: 100%;
+            border: 2px solid #aaa;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .gallery img,
+        .gallery video,
+        .gallery iframe {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>J's Gallery</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Gallery</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <div class="top">
+
+            <div class="text">
+
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse
+                    lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum
+                    ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin
+                    porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit
+                    amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim.
+                    Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum
+                    augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui
+                    ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+                    posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum.
+                    Maecenas adipiscing ante non diam sodales hendrerit. Ut velit mauris, egestas sed, gravida
+                    nec, ornare ut, mi. Aenean ut orci vel massa suscipit pulvinar. Nulla sollicitudin. Fusce
+                    varius, ligula non tempus aliquam, nunc turpis ullamcorper nibh, in tempus sapien eros vitae
+                    ligula. Pellentesque rhoncus nunc et augue. Integer id felis. Curabitur aliquet pellentesque
+                    diam. Integer quis metus vitae elit lobortis egestas. Lorem ipsum dolor sit amet, consectetuer
+                    adipiscing elit. Morbi vel erat non mauris convallis vehicula. Nulla et sapien. Integer
+                    tincidunt. Cras dapibus. Vivamus elementum semper nisi.
+                </p>
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Temporibus voluptates excepturi nemo
+                    pariatur blanditiis animi similique magnam perferendis labore maxime in a distinctio maiores, ab
+                    quisquam dolorem doloribus vero est itaque facilis perspiciatis voluptatibus. Ab dignissimos iure
+                    quidem, similique mollitia inventore odio esse minima sit accusamus autem. Reiciendis iure vitae
+                    iusto beatae illum repudiandae repellat voluptas autem a eum aut similique laboriosam incidunt
+                    soluta nihil molestias atque, distinctio labore aliquid. Enim vel quaerat exercitationem totam
+                    aliquam ullam tempore in maiores. Ipsa delectus autem unde repudiandae officia ut exercitationem, ad
+                    porro eaque possimus temporibus at rem animi doloremque aliquam beatae illum.
+                </p>
+
+            </div>
+
+            <div class="side-image">
+                <img src="https://i.postimg.cc/BbL66sTs/COW.jpg">
+            </div>
+
+        </div>
+
+        <div class="gallery">
+
+
+
+            <iframe width="600" height="300" src="https://www.youtube.com/embed/8ih1lWahuZ0" title="YouTube Video"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+
+            <img src="https://i.postimg.cc/T1LwwGVW/img4598.jpg">
+            <img src="https://i.postimg.cc/vTgBBMrB/img4532.jpg">
+            <img src="https://i.postimg.cc/wMyvvHXB/photo-2018-02-01.jpg">
+            <img src="https://i.postimg.cc/yxgddBmJ/photo-2018-02-31.jpg">
+            <img src="https://i.postimg.cc/90RMMVdr/johns-car-jpg.jpg">
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
